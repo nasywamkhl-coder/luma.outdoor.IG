@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>LUMA OUTDOOR | Instagram</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<a href="index.html">.</a>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body { 
+    background:#fafafa; 
+    font-family: 'Inter', sans-serif; 
+    color: #000000;
+    font-family: 'Inter', sans-serif; 
+    overflow-x: hidden;
+  }
+  a { text-decoration:none; color:inherit; cursor:pointer; }
+
+  /* PROFIL */
+  .profile-img { width:90px; height:90px; border-radius:50%; object-fit:cover; border: 1px solid #efefef; }
+  .verified { color:#0095f6; margin-left:5px; font-size: 14px; }
+  
+  /* HIGHLIGHTS */
+  .highlight img {
+    width:68px; height:68px;
+    border-radius:50%;
+    border:1px solid #dbdbdb;
+    padding: 3px;
+    object-fit:cover;
+    background: #fff;
+    transition: 0.3s;
+  }
+  .highlight:hover img { transform: scale(1.1); border-color: #f09433; }
+  .highlight small { display: block; font-size: 12px; margin-top: 5px; font-weight: 500; }
+
+  /* GRID POSTINGAN */
+  .post { padding: 1px; cursor: pointer; position: relative; overflow: hidden; }
+  .post img { 
+    width:100%; 
+    aspect-ratio: 1 / 1; 
+    object-fit:cover; 
+    transition: 0.5s;
+  }
+  .post:hover img { transform: scale(1.1); filter: brightness(0.8); }
+
+  /* ICON VIDEO */
+  .video-icon {
+    position:absolute; top:8px; right:8px;
+    color:white; font-size:18px;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+    z-index: 10;
+  }
+
+  /* BUTTONS */
+  .btn-edit {
+    background-color: #efefef;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 5px 0;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container mt-4 mb-5" style="max-width: 600px;">
+
+  <div class="row align-items-center mb-3" data-aos="fade-down">
+    <div class="col-4 text-center">
+      <img class="profile-img" src="logo/logo-luma.jpeg">
+    </div>
+    <div class="col-8">
+      <div class="d-flex align-items-center mb-2">
+        <h5 class="fw-bold mb-0 me-2" style="font-size: 20px;">luma.outdoor</h5>
+        <span class="verified">✔</span>
+      </div>
+      <div class="d-grid">
+        <button class="btn btn-edit">Edit Profile</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex justify-content-around py-2 border-top border-bottom mb-2 text-center" style="font-size: 14px;" data-aos="fade-up">
+    <div><strong>96</strong><br><span class="text-secondary">posts</span></div>
+    <div><strong>1M</strong><br><span class="text-secondary">followers</span></div>
+    <div><strong>18</strong><br><span class="text-secondary">following</span></div>
+  </div>
+
+  <div class="px-2 mb-4" style="font-size: 14px;" data-aos="fade-right">
+    <strong>LUMA OUTDOOR</strong><br>
+    Rental Gear & Trip Organizer ⛺<br>
+    Sewa Alat • Open Trip Gunung<br>
+    Melayani 24 jam<br>
+    📍 Kudus, Jawa Tengah<br>
+    🔗 <a href="index.html" class="text-primary fw-600">www.lumaoutdoor.id</a>
+  </div>
+
+ <div class="d-flex gap-4 px-2 mb-4 text-center overflow-auto pb-2">
+     <a data-bs-toggle="modal" data-bs-target="#modalOpen" class="highlight" data-aos="zoom-in" data-aos-delay="200">
+      <img src="pricelist/price-list.jpeg"> <small>The Catalog</small>
+    </a>
+    <a data-bs-toggle="modal" data-bs-target="#modalOpen" class="highlight" data-aos="zoom-in" data-aos-delay="200">
+      <img src="trip/opentrip.jpeg">
+      <small>Trip Options</small>
+    </a>
+    <a data-bs-toggle="modal" data-bs-target="#modalSewa" class="highlight" data-aos="zoom-in" data-aos-delay="300">
+      <img src="sewa/sewa.jpeg">
+      <small>Sewa</small>
+    </a>
+    <a data-bs-toggle="modal" data-bs-target="#modalGear" class="highlight" data-aos="zoom-in" data-aos-delay="400">
+      <img src="gear/gear.jpeg">
+      <small>Gear</small>
+    </a>
+  </div>
+
+  <div class="d-flex justify-content-around border-top pt-2 mb-1" style="font-size: 24px; color: #8e8e8e;">
+    <span class="text-dark border-top border-dark border-2 pt-1">▦</span>
+    <span>🎥</span>
+    <span>👤</span>
+  </div>
+
+  <div class="row g-1">
+    <div class="col-4 post" data-bs-toggle="modal" data-bs-target="#reelModal" data-aos="flip-left">
+      <img src="logo/logo-luma.jpeg"> 
+      <span class="video-icon">▶</span>
+    </div>
+
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post1.jpeg')"><img src="postingan/post1.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post2.jpeg')"><img src="postingan/post2.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post3.jpeg')"><img src="postingan/post3.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post4.jpeg')"><img src="postingan/post4.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('pricelist/price-list.jpeg')"><img src="pricelist/price-list.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post7.jpeg')"><img src="postingan/post7.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post8.jpeg')"><img src="postingan/post8.jpeg"></div>
+    <div class="col-4 post" data-aos="flip-left" data-bs-toggle="modal" data-bs-target="#postModal" onclick="bukaPost('postingan/post9.jpeg')"><img src="postingan/post9.jpeg"></div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalPrice"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><img src="pricelist/price-list.jpeg" class="img-fluid"></div></div></div>
+<div class="modal fade" id="modalOpen"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><img src="trip/opentrip.jpeg" class="img-fluid"></div></div></div>
+<div class="modal fade" id="modalSewa"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><img src="sewa/sewa.jpeg" class="img-fluid"></div></div></div>
+<div class="modal fade" id="modalGear"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><img src="gear/gear.jpeg" class="img-fluid"></div></div></div>
+
+<div class="modal fade" id="postModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header py-2 border-0"><h6 class="modal-title fw-bold">Postingan</h6><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <img id="imgTarget" src="" class="img-fluid">
+      <div class="p-3"><p class="mb-0"><b>luma.outdoor</b> Ready stok gear outdoor premium! ⛺✨</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="reelModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-black">
+      <video width="100%" controls autoplay loop muted><source src="logo/video-promosi.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  // Aktifkan AOS
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+
+  function bukaPost(sumberGambar) {
+    document.getElementById('imgTarget').src = sumberGambar;
+  }
+</script>
+
+</body>
+</html>
